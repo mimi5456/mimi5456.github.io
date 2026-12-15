@@ -83,6 +83,12 @@
   }
   .invite-box p{color:var(--muted);font-size:16px;line-height:1.8;margin-top:12px}
 
+  /* 宣傳短影音 */
+  .promo-video{
+    margin-top:28px;width:min(420px,100%);aspect-ratio:1/1;object-fit:cover;
+    border-radius:28px;box-shadow:0 8px 28px rgba(43,36,64,.12);background:#000;
+  }
+
   footer{margin-top:64px;color:var(--muted);font-size:14px}
 
   @media (max-width:640px){
@@ -130,6 +136,11 @@
         <p>寫貼文、做圖片、做短影音，幫忙經營社群。</p>
       </div>
     </div>
+  </section>
+
+  <section>
+    <h2>看看 Mimi 的宣傳短影音 🎬</h2>
+    <video class="promo-video" src="assets/promo.mp4" poster="assets/promo-poster.jpg" controls playsinline preload="metadata"></video>
   </section>
 
   <section>
