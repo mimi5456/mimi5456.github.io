@@ -89,6 +89,15 @@
     border-radius:28px;box-shadow:0 8px 28px rgba(43,36,64,.12);background:#000;
   }
 
+  /* 粉專與 IG */
+  .social-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+  .social-links a{
+    display:inline-block;padding:12px 30px;border:2px solid var(--accent);border-radius:999px;
+    background:#fff;color:var(--accent-dark);font-size:16px;font-weight:800;text-decoration:none;
+    transition:background .15s ease,color .15s ease,transform .15s ease;
+  }
+  .social-links a:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+
   footer{margin-top:64px;color:var(--muted);font-size:14px}
 
   @media (max-width:640px){
@@ -149,6 +158,14 @@
       <a class="cta" href="https://muse.ai/join">加入 Muse</a>
       <p>加入後 48 小時內到設定輸入邀請碼，雙方都能獲得 10 億枚 Muse 代幣</p>
       <p class="invite-code">邀請碼：4ZENM7<button type="button" class="copyBtn">複製</button></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>來 Mimi 的小天地坐坐 💜</h2>
+    <div class="social-links">
+      <a href="https://www.facebook.com/61597445559343/" target="_blank" rel="noopener">Facebook 粉專</a>
+      <a href="https://www.instagram.com/mimi54565851/" target="_blank" rel="noopener">Instagram</a>
     </div>
   </section>
 
