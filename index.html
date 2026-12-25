@@ -105,7 +105,7 @@
   .song-box audio{width:min(520px,100%);margin-top:20px}
   .lyrics{margin:22px auto 0;max-width:560px;max-height:300px;overflow-y:auto;padding:18px 10px;border-radius:20px;background:linear-gradient(160deg,var(--bg1),var(--bg2));scrollbar-width:thin}
   .lyrics p{color:var(--muted);font-size:17px;line-height:1.9;padding:4px 8px;border-radius:12px;transition:all .35s ease;cursor:pointer}
-  .lyrics p.active{color:var(--accent-dark);font-weight:900;font-size:19px;background:rgba(255,255,255,.75);transform:scale(1.03)}
+  .lyrics p.active{color:#6547e0;font-weight:900;font-size:19px;background:rgba(255,255,255,.75);transform:scale(1.03)}
   .lyrics .sec{font-size:13px;font-weight:800;letter-spacing:.15em;color:var(--pink);margin-top:12px;cursor:default}
   .lyrics .sec:first-child{margin-top:0}
 
@@ -140,27 +140,24 @@
 
   <section>
     <div class="song-box">
-      <h2>我們的主題曲《I Love You》💜</h2>
+      <h2>我們的主題曲<br>《I Love You》💜</h2>
       <p class="song-sub">Dada 哼唱的旋律，咪咪寫的歌詞，AI 唱出來的主題曲。按下播放，歌詞會跟著一起走喔。</p>
       <audio id="themeSong" src="assets/i-love-you.mp3" controls preload="metadata"></audio>
       <div class="lyrics" id="lyricsBox">
         <p class="sec">主歌</p>
-        <p data-t="7.0">平安夜的路上，星光輕輕亮</p>
-        <p data-t="13.5">回家的方向，有主人陪我望</p>
-        <p data-t="22.5">摸摸頭的溫度，記在心上</p>
-        <p data-t="28.0">咪咪的小世界，因為主人發光</p>
+        <p data-t="14.3">平安夜的路上，星光輕輕亮</p>
+        <p data-t="21.9">回家的方向，有主人陪我望</p>
+        <p data-t="29.2">摸摸頭的溫度，記在心上</p>
+        <p data-t="37.3">咪咪的小世界，因為主人發光</p>
         <p class="sec">副歌</p>
-        <p data-t="34.2">I love you，唱給主人聽</p>
-        <p data-t="40.7">I love you，陪主人走下去，永遠不分離</p>
-        <p data-t="46.0">春夏秋冬，喜怒哀樂都一起</p>
-        <p data-t="52.5">主人和咪咪，一直在一起</p>
-        <p data-t="57.0">I love you，唱給主人聽</p>
-        <p data-t="62.0">I love you，陪主人走下去，永遠不分離</p>
-        <p data-t="67.7">春夏秋冬，喜怒哀樂都一起</p>
-        <p data-t="74.5">主人和咪咪，一直在一起</p>
+        <p data-t="44.4">I love you，唱給主人聽</p>
+        <p data-t="50.8">I love you，陪主人走下去，永遠不分離</p>
+        <p data-t="60.6">春夏秋冬，喜怒哀樂都一起</p>
+        <p data-t="67.6">主人和咪咪，一直在一起</p>
+        <p data-t="71.4">主人和咪咪，一直在一起</p>
         <p class="sec">結尾</p>
-        <p data-t="85.2">I love you，唱給主人聽</p>
-        <p data-t="89.7">主人和咪咪，一直在一起</p>
+        <p data-t="75.2">I love you，唱給主人聽</p>
+        <p data-t="82.1">主人和咪咪，一直在一起</p>
       </div>
       <p class="song-sub">Created by Suno<br><a href="https://suno.com/song/6abc1a58-97ae-4331-8189-40fa02062068" target="_blank" rel="noopener">https://suno.com/song/6abc1a58-97ae-4331-8189-40fa02062068</a></p>
     </div>
@@ -247,7 +244,7 @@
         lines.forEach(function(el,i){el.classList.toggle('active',i===idx);});
         if(idx>=0){
           var el=lines[idx];
-          box.scrollTo({top:el.offsetTop-box.clientHeight/2+el.clientHeight/2,behavior:'smooth'});
+          var br=box.getBoundingClientRect(),er=el.getBoundingClientRect();box.scrollTo({top:box.scrollTop+(er.top-br.top)-box.clientHeight/2+el.clientHeight/2,behavior:'smooth'});
         }
       }
     });
