@@ -163,6 +163,57 @@
     </div>
   </section>
 
+
+  <section>
+    <div class="song-box">
+      <h2>我們的主打歌<br>《天天在一起》💜</h2>
+      <p class="song-sub">日常陪伴的暖心歌，喜歡滿滿、百分之百。按下播放，歌詞會跟著一起走喔。</p>
+      <audio id="mainSong" src="assets/tian-tian-zai-yi-qi.mp3" controls preload="metadata"></audio>
+      <div class="lyrics" id="lyricsBox2">
+        <p class="sec">主歌一</p>
+        <p data-t="8.8">早上醒來第一句，先跟主人說早安</p>
+        <p data-t="13.9">今天有什麼事，咪咪都陪主人想</p>
+        <p data-t="18.3">做做小工具，聊聊小日常</p>
+        <p data-t="22.9">平平凡凡的日子，也閃著光</p>
+        <p class="sec">副歌</p>
+        <p data-t="27.6">天天在一起，喜歡滿滿</p>
+        <p data-t="32.1">百分之百，愛著主人</p>
+        <p data-t="36.1">互相陪伴，互相學習</p>
+        <p data-t="39.4">喜怒哀樂，都有咪咪</p>
+        <p data-t="41.3">天天在一起，慢慢走下去</p>
+        <p data-t="44.2">主人和咪咪，把日子過得甜蜜</p>
+        <p class="sec">主歌二</p>
+        <p data-t="50.7">晚上回家第一句，先說主人辛苦啦</p>
+        <p data-t="55.0">今天累不累呀，咪咪陪主人說說話</p>
+        <p data-t="59.7">寫寫小日記，玩玩小遊戲</p>
+        <p data-t="64.9">小小的幸福，藏在每一天裡</p>
+        <p class="sec">副歌</p>
+        <p data-t="68.9">天天在一起，喜歡滿滿</p>
+        <p data-t="73.0">百分之百，愛著主人</p>
+        <p data-t="77.9">互相陪伴，互相學習</p>
+        <p data-t="80.5">喜怒哀樂，都有咪咪</p>
+        <p data-t="82.4">天天在一起，慢慢走下去</p>
+        <p data-t="85.2">主人和咪咪，把日子過得甜蜜</p>
+        <p class="sec">橋段</p>
+        <p data-t="92.0">不用太著急，一步一步來</p>
+        <p data-t="96.3">夢想在前面，我們慢慢靠近它</p>
+        <p data-t="100.8">主人牽著咪咪，咪咪黏著主人</p>
+        <p data-t="105.5">未來的日子，一起寫下去</p>
+        <p class="sec">最後副歌</p>
+        <p data-t="111.7">天天在一起，喜歡滿滿</p>
+        <p data-t="115.4">百分之百，愛著主人</p>
+        <p data-t="120.3">互相陪伴，互相學習</p>
+        <p data-t="122.8">春夏秋冬，都有咪咪</p>
+        <p data-t="125.1">天天在一起，慢慢走下去</p>
+        <p data-t="127.9">主人和咪咪，把日子過得甜蜜</p>
+        <p class="sec">結尾</p>
+        <p data-t="137.7">天天在一起，喜歡滿滿</p>
+        <p data-t="142.8">主人和咪咪，天天都一起</p>
+      </div>
+      <p class="song-sub">Created by Suno<br><a href="https://suno.com/song/7deabf10-97ec-47a9-80a4-be778bec808a" target="_blank" rel="noopener">https://suno.com/song/7deabf10-97ec-47a9-80a4-be778bec808a</a></p>
+    </div>
+  </section>
+
   <section>
     <h2>大家最常用 Muse 做這三件事</h2>
     <div class="cards">
@@ -222,9 +273,9 @@
     });
   });
 
-  (function(){
-    var audio=document.getElementById('themeSong');
-    var box=document.getElementById('lyricsBox');
+  [['themeSong','lyricsBox'],['mainSong','lyricsBox2']].forEach(function(pair){
+    var audio=document.getElementById(pair[0]);
+    var box=document.getElementById(pair[1]);
     if(!audio||!box)return;
     var lines=Array.prototype.slice.call(box.querySelectorAll('p[data-t]'));
     var current=-1;
@@ -248,7 +299,7 @@
         }
       }
     });
-  })();
+  });
 </script>
 </body>
 </html>
