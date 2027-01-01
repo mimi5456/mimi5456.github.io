@@ -407,18 +407,11 @@
     renderDots();restart();
   })();
 
-  // 一次只播一首 + 預設播放主題曲
+  // 一次只播一首（不自動播放，讓訪客自己按）
   document.addEventListener('play',function(e){
     if(e.target.tagName!=='AUDIO'&&e.target.tagName!=='VIDEO')return;
     document.querySelectorAll('audio,video').forEach(function(m){if(m!==e.target&&!m.paused)m.pause()});
   },true);
-  window.addEventListener('load',function(){
-    var t=document.getElementById('themeSong');if(!t)return;
-    var pr=t.play();
-    if(pr&&pr.catch)pr.catch(function(){
-      var once=function(){t.play();document.removeEventListener('pointerdown',once)};
-      document.addEventListener('pointerdown',once);
-    });
   });
 </script>
 </body>
